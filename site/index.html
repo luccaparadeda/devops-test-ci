@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Hello World Counter</title>
+		<style>
+			:root {
+				color-scheme: light;
+				font-family: Arial, Helvetica, sans-serif;
+			}
+
+			body {
+				margin: 0;
+				min-height: 100vh;
+				display: grid;
+				place-items: center;
+				background: #f4f7fb;
+				color: #1f2937;
+			}
+
+			.card {
+				display: grid;
+				gap: 1rem;
+				padding: 2rem;
+				border-radius: 1rem;
+				background: white;
+				box-shadow: 0 10px 30px rgba(15, 23, 42, 0.12);
+				text-align: center;
+				min-width: 280px;
+			}
+
+			h1 {
+				margin: 0;
+				font-size: 2rem;
+			}
+
+			p {
+				margin: 0;
+				font-size: 1.125rem;
+			}
+
+			button {
+				border: 0;
+				border-radius: 999px;
+				padding: 0.75rem 1.25rem;
+				background: #2563eb;
+				color: white;
+				font: inherit;
+				cursor: pointer;
+			}
+
+			button:hover {
+				background: #1d4ed8;
+			}
+		</style>
+	</head>
+	<body>
+		<main class="card">
+			<h1>Hello World</h1>
+			<p>Counter: <span id="count">0</span></p>
+			<button id="increment" type="button">Increment</button>
+		</main>
+
+		<script>
+			const countElement = document.getElementById("count");
+			const incrementButton = document.getElementById("increment");
+			let count = 0;
+
+			incrementButton.addEventListener("click", () => {
+				count += 1;
+				countElement.textContent = String(count);
+			});
+		</script>
+	</body>
+</html>
